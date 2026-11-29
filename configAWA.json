@@ -21,7 +21,7 @@
     ],
     "auto_penultimate_milestone": true,
     "enable_penultimate_milestone": false,
-    "last_post_hour": "2026-11-28 20:00:00",
+    "last_post_hour": "2026-11-29 00:00:00",
     "milestones": [
         {
             "milestone_message": "In-Game Bundle 1",
@@ -46,7 +46,7 @@
         {
             "milestone_message": "In-Game Bundle 2",
             "current_hours": 50000,
-            "unlocked": false
+            "unlocked": true
         },
         {
             "milestone_message": "20 ARP",
