@@ -1,0 +1,67 @@
+{
+    "goal_hours": 40000,
+    "event_start_unix": 1797292800,
+    "virtual_end_unix": 1798502400,
+    "game": "hotline-miami-community-event",
+    "game_mention": "<@$406646037571436544>",
+    "bar_start_rgb": [
+        251,
+        75,
+        178
+    ],
+    "bar_end_rgb": [
+        72,
+        210,
+        254
+    ],
+    "bar_empty_rgb": [
+        255,
+        255,
+        255
+    ],
+    "auto_penultimate_milestone": false,
+    "enable_penultimate_milestone": false,
+    "last_post_hour": "2026-12-15 00:00:00",
+    "milestones": [
+        {
+            "milestone_message": "20 ARP",
+            "current_hours": 5000,
+            "unlocked": false
+        },
+        {
+            "milestone_message": "20 ARP",
+            "current_hours": 10000,
+            "unlocked": false
+        },
+        {
+            "milestone_message": "20 ARP",
+            "current_hours": 15000,
+            "unlocked": false
+        },
+        {
+            "milestone_message": "20 ARP",
+            "current_hours": 20000,
+            "unlocked": false
+        },
+        {
+            "milestone_message": "20 ARP",
+            "current_hours": 25000,
+            "unlocked": false
+        },
+        {
+            "milestone_message": "20 ARP",
+            "current_hours": 30000,
+            "unlocked": false
+        },
+        {
+            "milestone_message": "35 ARP",
+            "current_hours": 35000,
+            "unlocked": false
+        },
+        {
+            "milestone_message": "35 ARP",
+            "current_hours": 40000,
+            "unlocked": false
+        }
+    ]
+}
