@@ -46,7 +46,7 @@
         {
             "milestone_message": "20 ARP",
             "current_hours": 25000,
-            "unlocked": false
+            "unlocked": true
         },
         {
             "milestone_message": "20 ARP",
